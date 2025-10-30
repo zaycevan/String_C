@@ -267,7 +267,7 @@ char* s_strerror(int errnum) {
     // * по индексам 41 и 58 в массиве ошибок отстуствуют какие-либо ошибки
     result = (char*)error_array[errnum];
   } else {
-    s_sprintf(unknown, "Unknown error %d", errnum);
+    sprintf(unknown, "Unknown error %d", errnum);
     result = unknown;
   }
 
